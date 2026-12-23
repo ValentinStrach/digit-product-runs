@@ -4,6 +4,8 @@
 
 Archived on Zenodo: version 1.1.0 (seven terms, 46 digits), DOI [10.5281/zenodo.25557351](https://doi.org/10.5281/zenodo.25557351); version 1.0.0, DOI [10.5281/zenodo.25548799](https://doi.org/10.5281/zenodo.25548799); all versions, DOI [10.5281/zenodo.25548798](https://doi.org/10.5281/zenodo.25548798).
 
+Preprint on alphaXiv (version 1, CC BY 4.0): [2612.digit-product-runs](https://www.alphaxiv.org/abs/2612.digit-product-runs), DOI [10.83249/vqwb-mg33](https://doi.org/10.83249/vqwb-mg33). Not peer reviewed.
+
 Let `P(n)` be the product of the decimal digits of `n`, and iterate `n -> n + P(n)`. A **run of length L** is a sequence of `L` successive terms with the same nonzero digit product `p`; it is then an arithmetic progression `n, n + p, ..., n + (L-1)p`.
 
 Two-term and three-term runs are OEIS [A327750](https://oeis.org/A327750) and [A340907](https://oeis.org/A340907). In A340907 (2021) Bernard Schott asked whether longer runs exist. This repository contains runs of five, six and seven terms, the least starts for lengths 2 to 5, a proof that no run has more than 72 terms, and a Lean 4 formalisation.
