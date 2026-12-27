@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25548798.svg)](https://doi.org/10.5281/zenodo.25548798)
 
-Archived on Zenodo: version 1.1.0 (seven terms, 46 digits), DOI [10.5281/zenodo.25557351](https://doi.org/10.5281/zenodo.25557351); version 1.0.0, DOI [10.5281/zenodo.25548799](https://doi.org/10.5281/zenodo.25548799); all versions, DOI [10.5281/zenodo.25548798](https://doi.org/10.5281/zenodo.25548798).
+Archived on Zenodo: version 1.2.0 (seven terms, 45 digits), DOI [10.5281/zenodo.25680404](https://doi.org/10.5281/zenodo.25680404); version 1.1.0 (46 digits), DOI [10.5281/zenodo.25557351](https://doi.org/10.5281/zenodo.25557351); version 1.0.0, DOI [10.5281/zenodo.25548799](https://doi.org/10.5281/zenodo.25548799); all versions, DOI [10.5281/zenodo.25548798](https://doi.org/10.5281/zenodo.25548798).
 
 Preprint on alphaXiv (version 1, CC BY 4.0): [2612.digit-product-runs](https://www.alphaxiv.org/abs/2612.digit-product-runs), DOI [10.83249/vqwb-mg33](https://doi.org/10.83249/vqwb-mg33). Not peer reviewed.
 
