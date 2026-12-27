@@ -7,7 +7,7 @@ project:
     product p, that is, of a progression n, n + p, ..., n + (L-1)p whose terms all have digit
     product p. We prove that runs of five terms (starting at 677492519734578),
     of six terms (starting at 355555557718363769724543983115779999999) and of seven terms
-    (starting at 2677888888882692839931678715536226581992467999) exist, that there
+    (starting at 778889999996524662783935131661136378977875999) exist, that there
     are runs of each of these lengths with arbitrarily large start and with arbitrarily large step, that the
     digit product of a run of at least five terms is a multiple of ten, and that no run has more
     than 72 terms. The question of runs longer than three terms was asked in OEIS A340907.

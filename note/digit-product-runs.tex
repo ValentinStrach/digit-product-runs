@@ -16,7 +16,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Let $P(n)$ be the product of the decimal digits of $n$, and iterate $n\mapsto n+P(n)$. OEIS sequences A327750 and A340907 list the starts of two and of three successive terms with the same nonzero digit product, and B.~Schott asked in 2021 whether longer runs exist. We show by exhaustive computation that the least starts of runs of length $2,3,4,5$ are $28$, $262713$, $4832865179$ and $677492519734578$. We exhibit a run of length six, whose terms have $39$ digits, and a run of length seven, whose terms have $46$ digits. We prove that there are runs of length five, six and seven with arbitrarily large start and with arbitrarily large step, that the digit product of any run of length at least five is a multiple of ten, and that no run has more than $72$ terms. These statements, except for the minimality of the starts, are formalised in Lean~4. The least start of a run of length six has between $28$ and $39$ digits. To our knowledge no run of length five, six or seven had been published before; we do not know whether a run of length eight exists.
+Let $P(n)$ be the product of the decimal digits of $n$, and iterate $n\mapsto n+P(n)$. OEIS sequences A327750 and A340907 list the starts of two and of three successive terms with the same nonzero digit product, and B.~Schott asked in 2021 whether longer runs exist. We show by exhaustive computation that the least starts of runs of length $2,3,4,5$ are $28$, $262713$, $4832865179$ and $677492519734578$. We exhibit a run of length six, whose terms have $39$ digits, and a run of length seven, whose terms have $45$ digits. We prove that there are runs of length five, six and seven with arbitrarily large start and with arbitrarily large step, that the digit product of any run of length at least five is a multiple of ten, and that no run has more than $72$ terms. These statements, except for the minimality of the starts, are formalised in Lean~4. The least start of a run of length six has between $28$ and $39$ digits. To our knowledge no run of length five, six or seven had been published before; we do not know whether a run of length eight exists.
 \end{abstract}
 
 \section{Definitions}
@@ -134,7 +134,21 @@ with $t=30$ and $Q=34835065137266688000$: the seven numbers $B_0+is$, $0\le i\le
 \bottomrule
 \end{tabular}
 \end{center}
-with digit product and step $p=s\cdot10^3=2^{47}\cdot3^{25}\cdot5^3\cdot7^5$. Neither $n-p$ nor $n+7p$ has digit product $p$. This is the least start for this core; other cores may give shorter starts. All seven terms have $46$ digits, so Proposition~\ref{inf} applies again: there are runs of length seven with arbitrarily large start, and with arbitrarily large step.
+with digit product and step $p=s\cdot10^3=2^{47}\cdot3^{25}\cdot5^3\cdot7^5$. Neither $n-p$ nor $n+7p$ has digit product $p$. This is the least start for this core. All seven terms have $46$ digits. A later core, for the step $s=153616397964107550551596597248=2^{25}\cdot3^{33}\cdot7^7$, is $B_0=6524662783935131661136378977875$, with $Q=15804798071537664000$; here $10^3s/Q=2^9\cdot3^{18}\cdot7^2$, the product of the fourteen digits $7,7,8,8,8$ and nine nines, and the least completion is
+\begin{center}\small
+\begin{tabular}{r}
+\toprule
+778889999996524662783935131661136378977875999\\
+778889999996678279181899239211687975575123999\\
+778889999996831895579863346762239572172371999\\
+778889999996985511977827454312791168769619999\\
+778889999997139128375791561863342765366867999\\
+778889999997292744773755669413894361964115999\\
+778889999997446361171719776964445958561363999\\
+\bottomrule
+\end{tabular}
+\end{center}
+with step $p=2^{28}\cdot3^{33}\cdot5^3\cdot7^7$, again with neither $n-p$ nor $n+7p$ of digit product $p$. This start has $45$ digits; the search is not exhaustive and other cores may give shorter starts. As all terms have $45$ digits, Proposition~\ref{inf} applies again: there are runs of length seven with arbitrarily large start, and with arbitrarily large step.
 
 \section{Formalisation}
 The repository \cite{repo} contains a Lean~4 development in core Lean, without Mathlib. It proves the existence of the runs of length four, five, six and seven given above, Proposition~\ref{inf} and its analogues for lengths six and seven, Lemmas~\ref{even} and~\ref{ten} and Theorem~\ref{max}. The finite checks of Theorem~\ref{max} are evaluated by the kernel; the axioms used are \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The minimality of the starts, the counts, the lower bound on starts of length six and the search for cores of length seven are computations and are \emph{not} formalised.

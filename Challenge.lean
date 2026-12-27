@@ -87,16 +87,16 @@ theorem infinitely_many_six :
 theorem unbounded_steps_six : ∀ N, ∃ n p, N < p ∧ Run 6 n p := by sorry
 
 /-- **A run of seven terms.** The integers
-`2677888888882692839931678715536226581992467999 + i * 250519408302635609503265980416000`,
-for `i = 0, …, 6`, all have digit product `250519408302635609503265980416000`, that is
-`2^47 * 3^25 * 5^3 * 7^5`. -/
-theorem seven_terms : Run 7 2677888888882692839931678715536226581992467999
-    250519408302635609503265980416000 := by sorry
+`778889999996524662783935131661136378977875999 + i * 153616397964107550551596597248000`,
+for `i = 0, …, 6`, all have digit product `153616397964107550551596597248000`, that is
+`2^28 * 3^33 * 5^3 * 7^7`. -/
+theorem seven_terms : Run 7 778889999996524662783935131661136378977875999
+    153616397964107550551596597248000 := by sorry
 
 /-- **There are infinitely many runs of seven terms**: beyond any bound `N`, some `n` starts a
 run of seven terms (with the same digit product as above). -/
 theorem infinitely_many_seven :
-    ∀ N, ∃ n, N < n ∧ Run 7 n 250519408302635609503265980416000 := by sorry
+    ∀ N, ∃ n, N < n ∧ Run 7 n 153616397964107550551596597248000 := by sorry
 
 /-- **The steps of runs of seven terms are unbounded.** -/
 theorem unbounded_steps_seven : ∀ N, ∃ n p, N < p ∧ Run 7 n p := by sorry
